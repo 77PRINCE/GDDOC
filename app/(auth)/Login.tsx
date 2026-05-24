@@ -39,7 +39,7 @@ export default function LoginScreen() {
     }
 
     signIn(email);
-    router.replace("/main/home");
+    router.replace("/main");
   };
 
   return (
